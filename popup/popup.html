@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Web LMS</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="popup-card">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-icon">🌙</div>
+        <div>
+          <h1>Dark Web LMS</h1>
+          <span id="currentHostDisplay" class="host-text">Detecting site...</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- Big Power Toggle Button -->
+      <button id="toggleBtn" class="power-button active">
+        <div class="power-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+            <line x1="12" y1="2" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <span id="statusText" class="status-label">DARK MODE ON</span>
+      </button>
+
+      <!-- Theme Selector -->
+      <div class="theme-selector">
+        <span class="theme-title">Theme Color</span>
+        <div class="theme-options">
+          <button class="theme-btn active" data-theme="blue">
+            <span class="dot blue-dot"></span> Blue
+          </button>
+          <button class="theme-btn" data-theme="green">
+            <span class="dot green-dot"></span> Green
+          </button>
+          <button class="theme-btn" data-theme="purple">
+            <span class="dot purple-dot"></span> Purple
+          </button>
+          <button class="theme-btn" data-theme="red">
+            <span class="dot red-dot"></span> Red
+          </button>
+          <button class="theme-btn" data-theme="amber">
+            <span class="dot amber-dot"></span> Amber
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Click to toggle dark mode on this page</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Web LMS - Website Color Customizer",
+  "version": "1.0.0",
+  "description": "A high-performance website color transformer & dark mode styler featuring preset themes, brightness/contrast sliders, custom color pickers, and per-site memory.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "css": [
+        "content/content.css",
+        "content/theme-blue.css",
+        "content/theme-green.css",
+        "content/theme-purple.css",
+        "content/theme-red.css",
+        "content/theme-amber.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

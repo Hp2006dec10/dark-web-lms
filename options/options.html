@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Web LMS - Color customizer</title>
+  <link rel="stylesheet" href="options.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="options-container">
+    <!-- Header -->
+    <header class="options-header">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a7 7 0 1 0 10 10A10 10 0 0 0 12 2z"></path>
+          </svg>
+        </div>
+        <div>
+          <h2>Website Color Customizer</h2>
+          <p>Global Color Profiles & Exclusions Manager</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="options-body">
+      <!-- Global Default Profile -->
+      <section class="settings-card">
+        <h3>Global Default Preset</h3>
+        <p class="setting-desc">Choose the default color styling applied to newly visited websites:</p>
+        
+        <div class="setting-item">
+          <label for="globalPresetSelect">Default Theme Preset</label>
+          <select id="globalPresetSelect">
+            <option value="dark">🌙 Dark Mode (Default)</option>
+            <option value="pitch_black">⬛ Pitch Black (OLED)</option>
+            <option value="sepia">📜 Warm Sepia (Reader)</option>
+            <option value="solarized">☀️ Solarized Dark</option>
+            <option value="cyber_neon">⚡ Cyber Neon</option>
+            <option value="high_contrast">👁️ High Contrast</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Excluded Websites Manager -->
+      <section class="settings-card">
+        <h3>Disabled Websites</h3>
+        <p class="setting-desc">Websites where custom color styling is currently turned off:</p>
+        <ul id="disabledHostsList" class="hosts-list">
+          <!-- Dynamically loaded -->
+        </ul>
+        <button id="clearDisabledHostsBtn" class="btn-secondary btn-sm">Re-enable All Sites</button>
+      </section>
+
+      <!-- Backup & Data Management -->
+      <section class="settings-card">
+        <h3>Backup & Export</h3>
+        <p class="setting-desc">Export or restore your color profiles and site configurations as a JSON file.</p>
+        
+        <div class="action-row">
+          <button id="exportDataBtn" class="btn-primary">Export Settings (JSON)</button>
+          <label for="importFileInput" class="btn-secondary custom-file-upload">Import Settings (JSON)</label>
+          <input type="file" id="importFileInput" accept=".json">
+        </div>
+      </section>
+    </main>
+
+    <footer class="options-footer">
+      <span>Dark Web LMS - Website Color Customizer v1.0.0</span>
+      <span id="saveStatus" class="status-msg"></span>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

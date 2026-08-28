@@ -1,0 +1,341 @@
+/* ==========================================================================
+   PURPLE THEME OVERRIDES (html.dark-mode-active[data-theme="purple"])
+   ========================================================================== */
+
+html.dark-mode-active[data-theme="purple"] {
+  background-color: #080312 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header {
+  background: linear-gradient(30deg, #080312, #250b4d) !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header a,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header h1,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header h2,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header h3,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header div,
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header i {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header span {
+  color: #000000 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .degrade-theme-red1 #header a:hover {
+  color: #cacaca !important;
+}
+
+html.dark-mode-active[data-theme="purple"] #page-wrapper,
+html.dark-mode-active[data-theme="purple"] #page {
+  background-color: #080312 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] #page-content .card .tab-content {
+  border: 1px solid #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] #page.drawers .main-inner,
+html.dark-mode-active[data-theme="purple"] .login-wrapper.login_theme--login_theme_block .login-area,
+html.dark-mode-active[data-theme="purple"] .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content,
+html.dark-mode-active[data-theme="purple"] .card,
+html.dark-mode-active[data-theme="purple"] .card-body,
+html.dark-mode-active[data-theme="purple"] .modal-content,
+html.dark-mode-active[data-theme="purple"] .dropdown-menu,
+html.dark-mode-active[data-theme="purple"] .list-group-item,
+html.dark-mode-active[data-theme="purple"] nav.navbar,
+html.dark-mode-active[data-theme="purple"] header,
+html.dark-mode-active[data-theme="purple"] .bg-white,
+html.dark-mode-active[data-theme="purple"] .bg-light,
+html.dark-mode-active[data-theme="purple"] #region-main {
+  background-color: #080312 !important;
+  background: #080312 !important;
+  color: #faf5ff !important;
+  border-color: #120726 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .login-wrapper .login-area .login-form-area,
+html.dark-mode-active[data-theme="purple"] .form-control,
+html.dark-mode-active[data-theme="purple"] input[type="text"],
+html.dark-mode-active[data-theme="purple"] input[type="password"],
+html.dark-mode-active[data-theme="purple"] input[type="email"],
+html.dark-mode-active[data-theme="purple"] textarea,
+html.dark-mode-active[data-theme="purple"] select {
+  background-color: #200d45 !important;
+  color: #faf5ff !important;
+  border-color: #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] h1 {
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] h2,
+html.dark-mode-active[data-theme="purple"] h3 {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] h4,
+html.dark-mode-active[data-theme="purple"] h5,
+html.dark-mode-active[data-theme="purple"] h6,
+html.dark-mode-active[data-theme="purple"] .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h1,
+html.dark-mode-active[data-theme="purple"] .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h2,
+html.dark-mode-active[data-theme="purple"] .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h3 {
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] a,
+html.dark-mode-active[data-theme="purple"] .login-wrapper .login-area .login-form-area a {
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] a:hover {
+  color: #d8b4fe !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .block-my-links .ff_one {
+  background: linear-gradient(135deg, rgba(32, 13, 69, 0.85), rgba(8, 3, 18, 0.9)) !important;
+  background-color: #080312 !important;
+  backdrop-filter: blur(12px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(180%) !important;
+  border: 1px solid #321469 !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .block-my-links .ff_one .detais {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .activity-item,
+html.dark-mode-active[data-theme="purple"] .activityinstance,
+html.dark-mode-active[data-theme="purple"] .course-content .section .activity-item {
+  background: linear-gradient(135deg, rgba(32, 13, 69, 0.85), rgba(8, 3, 18, 0.9)) !important;
+  background-color: #120726 !important;
+  backdrop-filter: blur(12px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(180%) !important;
+  border: 1px solid #321469 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .activity-item .activity-name-area .aalink {
+  color: #fff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .activity-item:hover,
+html.dark-mode-active[data-theme="purple"] .activityinstance:hover {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.25), rgba(18, 7, 38, 0.95)) !important;
+  border-color: #c084fc !important;
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45), 0 0 15px rgba(192, 132, 252, 0.25) !important;
+  transform: translateY(-2px) !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .activity-item .activity-dates,
+html.dark-mode-active[data-theme="purple"] .activity-item .text-muted {
+  color: #d8b4fe !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .dropdown .dropdown-menu,
+html.dark-mode-active[data-theme="purple"] .dropdown .dropdown-menu a {
+  color: #faf5ff !important;
+  background-color: #200d45 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .dropdown .dropdown-menu a:hover {
+  background-color: #321469 !important;
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li a,
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span {
+  background: #200d45 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li a:before,
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span:before,
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li a:after,
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span:after {
+  border-left: 15px solid #c084fc;
+}
+
+html.dark-mode-active[data-theme="purple"] .path-mod .activity-header:not(:empty) {
+  background-color: #200d45 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .popover-region-container,
+html.dark-mode-active[data-theme="purple"] .popover-region-content-container {
+  background-color: #200d45 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .content-item-container {
+  border-bottom: 1px solid #321469 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .content-item-container.unread {
+  background-color: #080312 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .content-item-container:hover {
+  background-color: #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .frontpage-course-box .course-item {
+  background: linear-gradient(135deg, rgba(32, 13, 69, 0.85), rgba(8, 3, 18, 0.9)) !important;
+  backdrop-filter: blur(17px) !important;
+  border: 1px solid #321469 !important;
+  color: #faf5ff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .generaltable {
+  color: #faf5ff !important;
+  border-color: #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .generaltable th,
+html.dark-mode-active[data-theme="purple"] .generaltable tbody th {
+  color: #c084fc !important;
+  background-color: #200d45 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .generaltable td {
+  background-color: #080312 !important;
+  color: #faf5ff !important;
+  border-color: #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .generaltable tbody>tr:nth-child(odd)>th,
+html.dark-mode-active[data-theme="purple"] .generaltable tbody>tr:nth-child(odd)>td {
+  background-color: #120726 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .table-bordered th,
+html.dark-mode-active[data-theme="purple"] .table-bordered td {
+  border: 1px solid #321469;
+}
+
+html.dark-mode-active[data-theme="purple"] .sr-only-focusable:not(:focus),
+html.dark-mode-active[data-theme="purple"] .fa-sr-only-focusable:not(:focus) {
+  color: #c084fc !important;
+  background-color: #200d45 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .btn-primary,
+html.dark-mode-active[data-theme="purple"] input[type="submit"],
+html.dark-mode-active[data-theme="purple"] button[type="submit"] {
+  background-color: #7e22ce !important;
+  background: #7e22ce !important;
+  border-color: #6b21a8 !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .btn-primary:hover {
+  background-color: #6b21a8 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .btn-secondary {
+  background-color: #200d45 !important;
+  background: #200d45 !important;
+  border-color: #321469 !important;
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .btn-secondary:hover {
+  background-color: #321469 !important;
+  color: #d8b4fe !important;
+  border-color: #c084fc !important;
+}
+
+/* Outline Secondary Dropdown Buttons */
+html.dark-mode-active[data-theme="purple"] .btn-outline-secondary,
+html.dark-mode-active[data-theme="purple"] .btn.btn-outline-secondary {
+  color: #c084fc !important;
+  border-color: #c084fc !important;
+  background-color: transparent !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .btn-outline-secondary:hover,
+html.dark-mode-active[data-theme="purple"] .btn.btn-outline-secondary:hover,
+html.dark-mode-active[data-theme="purple"] .btn.btn-outline-secondary.dropdown-toggle:hover,
+html.dark-mode-active[data-theme="purple"] .btn.btn-outline-secondary.dropdown-toggle:focus {
+  color: #ffffff !important;
+  background-color: #7e22ce !important;
+  border-color: #6b21a8 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .page-item .page-link {
+  color: #ffffff !important;
+  background-color: #200d45 !important;
+  border-color: #321469 !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .page-item.active .page-link,
+html.dark-mode-active[data-theme="purple"] .page-item .page-link:hover {
+  background-color: #7e22ce !important;
+  border-color: #ffffff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .activity-navigation #prev-activity-link,
+html.dark-mode-active[data-theme="purple"] .activity-navigation #next-activity-link {
+  background: linear-gradient(135deg, rgba(32, 13, 69, 0.85), rgba(8, 3, 18, 0.9)) !important;
+  background-color: #120726 !important;
+  border: 1px solid #321469 !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  color: #fff !important;
+  white-space: pre-wrap;
+}
+
+html.dark-mode-active[data-theme="purple"] .message-app .message.received {
+  background: linear-gradient(135deg, rgba(32, 13, 69, 0.85), rgba(8, 3, 18, 0.9)) !important;
+  background-color: #120726 !important;
+  color: #fff !important;
+  border: 1px solid #321469 !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .message-app .message.received h6 {
+  color: #c084fc !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .path-grade-report-user .user-report-container {
+  background-color: #080312 !important;
+  color: #fff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .tertiary-navigation .tertiary-navigation-selector .dropdown-toggle {
+  color: #fff !important;
+}
+
+html.dark-mode-active[data-theme="purple"] .simplesearchform .input-group-append .btn {
+  background: none !important;
+}
+
+/* Secondary Navigation Container & Active Tabs */
+html.dark-mode-active[data-theme="purple"] .secondary-navigation {
+  background-color: #080312 !important;
+  border-bottom: 1px solid #321469 !important;
+}
+
+/* Secondary Navigation Active Tabs */
+html.dark-mode-active[data-theme="purple"] .secondary-navigation .navigation .nav-tabs .nav-item .nav-link.active,
+html.dark-mode-active[data-theme="purple"] .secondary-navigation .navigation .nav-tabs .nav-link.active {
+  color: #c084fc !important;
+  background-color: #200d45 !important;
+}

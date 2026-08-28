@@ -1,0 +1,56 @@
+https://lmsug24.iiitkottayam.ac.in/login/index.php
+
+.dropdown .dropdown-menu a {
+    color: #757575;
+    background: #fff;
+}
+
+#page-header .crumbs li a, #page-header .crumbs li span {
+    background: #f3f5fa;
+}
+
+.path-mod .activity-header:not(:empty) {
+    background-color: #f8f9fa;
+}
+
+.popover-region-container {
+    background-color: #fff;
+}
+
+.popover-region-content-container {
+    background-color: #fff;
+}
+
+.content-item-container.unread {
+    margin: 0;
+    background-color: #1b1717;
+}
+
+.content-item-container {
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    padding: 5px;
+    position: relative;
+    margin: 0;
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.frontpage-course-box .course-item {
+    background: #fff;
+    backdrop-filter: blur(17px);
+}
+
+.generaltable tbody>tr:nth-child(odd)>th {
+    background-color: rgb(var(--color_white_8));
+}
+
+.generaltable tbody>tr:nth-child(odd)>td {
+    background-color: rgb(255 6 6);
+}
+
+.generaltable tbody th {
+    color: rgb(5 23 51);
+}
