@@ -194,10 +194,14 @@ html.dark-mode-active[data-theme="blue"] #page-header .crumbs li a {
 
 html.dark-mode-active #page-header .crumbs li a:before,
 html.dark-mode-active #page-header .crumbs li span:before,
+html.dark-mode-active[data-theme="blue"] #page-header .crumbs li a:before {
+  border-left: 15px solid #111c38 !important;
+}
+
 html.dark-mode-active #page-header .crumbs li a:after,
 html.dark-mode-active #page-header .crumbs li span:after,
-html.dark-mode-active[data-theme="blue"] #page-header .crumbs li a:before {
-  border-left: 15px solid #38bdf8;
+html.dark-mode-active[data-theme="blue"] #page-header .crumbs li a:after {
+  border-left: 15px solid #030712 !important;
 }
 
 html.dark-mode-active .path-mod .activity-header:not(:empty),

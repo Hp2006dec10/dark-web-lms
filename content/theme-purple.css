@@ -161,10 +161,13 @@ html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span {
 }
 
 html.dark-mode-active[data-theme="purple"] #page-header .crumbs li a:before,
-html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span:before,
+html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span:before {
+  border-left: 15px solid #200d45 !important;
+}
+
 html.dark-mode-active[data-theme="purple"] #page-header .crumbs li a:after,
 html.dark-mode-active[data-theme="purple"] #page-header .crumbs li span:after {
-  border-left: 15px solid #c084fc;
+  border-left: 15px solid #080312 !important;
 }
 
 html.dark-mode-active[data-theme="purple"] .path-mod .activity-header:not(:empty) {
