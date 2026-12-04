@@ -78,6 +78,29 @@ dark-web-lms/
 
 ---
 
+## Download and install
+
+1. Download `dark-web-lms.zip` from the
+   [latest release](https://github.com/Hp2006dec10/dark-web-lms/releases/tag/v2.0.1).
+2. Extract the ZIP into a permanent folder.
+3. Open `chrome://extensions` in Chrome.
+4. Enable **Developer mode** in the top-right corner.
+5. Click **Load unpacked**.
+6. Select the extracted folder containing `manifest.json`.
+7. Open Chrome’s Extensions menu and pin the extension if needed.
+
+Keep the extracted folder on your computer because Chrome loads the
+extension from that location.
+
+## Update
+
+1. Download and extract the latest release.
+2. Replace the files in your existing extension folder.
+3. Open `chrome://extensions`.
+4. Click the extension’s **Reload** button.
+
+---
+
 ## 🌐 Compatibility
 
 - **Google Chrome** (v88+)
