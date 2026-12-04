@@ -1,6 +1,6 @@
 # 🌙 Dark Web LMS — Website Color Customizer
 
-A high-performance, lightweight **Manifest V3 Browser Extension** designed to transform bright, eye-straining websites into beautiful dark mode themes. Specially tuned for LMS portals (e.g. **IIIT Kottayam LMS**) and general web pages with per-site memory, custom presets, accent themes, and exportable settings.
+A high-performance, lightweight **Manifest V3 Browser Extension** designed to transform bright, eye-straining websites into beautiful dark mode themes. Specially tuned for IIITK domain websites (e.g. **IIIT Kottayam LMS**) and general web pages with per-site memory, custom presets, accent themes, and exportable settings.
 
 ---
 
