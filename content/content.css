@@ -1,7 +1,677 @@
-/* Dark Web LMS - Main Stylesheet (Modular Theme Entry) */
+/* ==========================================================================
+   DARK WEB LMS - COMMON STYLESHEET
+   All rules here reference theme variables defined in theme-variables.css.
+   Add or edit a rule once here to apply it across every theme.
+   ========================================================================== */
 
-@import url('theme-blue.css');
-@import url('theme-green.css');
-@import url('theme-purple.css');
-@import url('theme-red.css');
-@import url('theme-amber.css');
+html.dark-mode-active {
+  background-color: var(--dw-bg-base) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+/* Header */
+html.dark-mode-active .degrade-theme-red1 #header {
+  background: var(--dw-header-bg) !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode-active .degrade-theme-red1 #header,
+html.dark-mode-active .degrade-theme-red1 #header a,
+html.dark-mode-active .degrade-theme-red1 #header h1,
+html.dark-mode-active .degrade-theme-red1 #header h2,
+html.dark-mode-active .degrade-theme-red1 #header h3,
+html.dark-mode-active .degrade-theme-red1 #header div,
+html.dark-mode-active .degrade-theme-red1 #header i {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active .degrade-theme-red1 #header span {
+  color: #000000 !important;
+}
+
+html.dark-mode-active .degrade-theme-red1 #header a:hover {
+  color: #cacaca !important;
+}
+
+/* Page & Base Containers */
+html.dark-mode-active #page-wrapper,
+html.dark-mode-active #page {
+  background-color: var(--dw-bg-base) !important;
+}
+
+html.dark-mode-active #page-content .card .tab-content {
+  border: 1px solid var(--dw-border) !important;
+}
+
+html.dark-mode-active #page.drawers .main-inner,
+html.dark-mode-active .frontpage_about_area,
+html.dark-mode-active .login-wrapper.login_theme--login_theme_block .login-area,
+html.dark-mode-active .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content,
+html.dark-mode-active .card,
+html.dark-mode-active .modal-content,
+html.dark-mode-active .dropdown-menu,
+html.dark-mode-active nav.navbar,
+html.dark-mode-active header,
+html.dark-mode-active .bg-light,
+html.dark-mode-active #region-main {
+  background-color: var(--dw-bg-base) !important;
+  background: var(--dw-bg-base) !important;
+  color: var(--dw-text-primary) !important;
+  border-color: var(--dw-bg-surface) !important;
+}
+
+/* Icon Buttons */
+html.dark-mode-active .btn.btn-icon {
+  color: #ffffff !important;
+  background-color: var(--dw-bg-elevated) !important;
+}
+
+html.dark-mode-active .btn.btn-icon:hover {
+  background-color: var(--dw-border) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active .drawerheader,
+html.dark-mode-active .drawercontent,
+html.dark-mode-active .bg-white,
+html.dark-mode-active .block-region .block .card-body .card-text,
+html.dark-mode-active .block-region .block .card-body .card-title{
+  background-color: var(--dw-bg-elevated) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active .bg-white\/70,
+html.dark-mode-active .hover\:bg-white\/70:hover {
+  background-color: var(--dw-bg-translucent) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+/* Tailwind Slate Text Scale (Theme-derived across all weights 50-950) */
+html.dark-mode-active {
+  --dw-slate-950: #ffffff;
+  --dw-slate-900: var(--dw-text-primary);
+  --dw-slate-800: color-mix(in srgb, var(--dw-text-primary) 82%, var(--dw-text-muted));
+  --dw-slate-700: color-mix(in srgb, var(--dw-text-primary) 52%, var(--dw-text-muted));
+  --dw-slate-600: var(--dw-text-muted);
+  --dw-slate-500: color-mix(in srgb, var(--dw-text-muted) 85%, var(--dw-bg-elevated));
+  --dw-slate-400: color-mix(in srgb, var(--dw-text-muted) 70%, var(--dw-bg-elevated));
+  --dw-slate-300: color-mix(in srgb, var(--dw-text-muted) 88%, var(--dw-text-primary));
+  --dw-slate-200: color-mix(in srgb, var(--dw-text-primary) 75%, var(--dw-text-muted));
+  --dw-slate-100: var(--dw-text-primary);
+  --dw-slate-50: #ffffff;
+}
+
+html.dark-mode-active .text-slate-950,
+html.dark-mode-active .hover\:text-slate-950:hover,
+html.dark-mode-active .focus\:text-slate-950:focus {
+  color: var(--dw-slate-950) !important;
+}
+
+html.dark-mode-active .text-slate-900,
+html.dark-mode-active .hover\:text-slate-900:hover,
+html.dark-mode-active .focus\:text-slate-900:focus {
+  color: var(--dw-slate-900) !important;
+}
+
+html.dark-mode-active .text-slate-800,
+html.dark-mode-active .hover\:text-slate-800:hover,
+html.dark-mode-active .focus\:text-slate-800:focus {
+  color: var(--dw-slate-800) !important;
+}
+
+html.dark-mode-active .text-slate-700,
+html.dark-mode-active .hover\:text-slate-700:hover,
+html.dark-mode-active .focus\:text-slate-700:focus {
+  color: var(--dw-slate-700) !important;
+}
+
+html.dark-mode-active .text-slate-600,
+html.dark-mode-active .hover\:text-slate-600:hover,
+html.dark-mode-active .focus\:text-slate-600:focus {
+  color: var(--dw-slate-600) !important;
+}
+
+html.dark-mode-active .text-slate-500,
+html.dark-mode-active .hover\:text-slate-500:hover,
+html.dark-mode-active .focus\:text-slate-500:focus {
+  color: var(--dw-slate-500) !important;
+}
+
+html.dark-mode-active .text-slate-400,
+html.dark-mode-active .hover\:text-slate-400:hover,
+html.dark-mode-active .focus\:text-slate-400:focus {
+  color: var(--dw-slate-400) !important;
+}
+
+html.dark-mode-active .text-slate-300,
+html.dark-mode-active .hover\:text-slate-300:hover,
+html.dark-mode-active .focus\:text-slate-300:focus {
+  color: var(--dw-slate-300) !important;
+}
+
+html.dark-mode-active .text-slate-200,
+html.dark-mode-active .hover\:text-slate-200:hover,
+html.dark-mode-active .focus\:text-slate-200:focus {
+  color: var(--dw-slate-200) !important;
+}
+
+html.dark-mode-active .text-slate-100,
+html.dark-mode-active .hover\:text-slate-100:hover,
+html.dark-mode-active .focus\:text-slate-100:focus {
+  color: var(--dw-slate-100) !important;
+}
+
+html.dark-mode-active .text-slate-50,
+html.dark-mode-active .hover\:text-slate-50:hover,
+html.dark-mode-active .focus\:text-slate-50:focus {
+  color: var(--dw-slate-50) !important;
+}
+
+/* Slate Surfaces & Borders (Keep Tailwind containers theme-aligned) */
+html.dark-mode-active .bg-slate-50,
+html.dark-mode-active .bg-slate-100,
+html.dark-mode-active .hover\:bg-slate-50:hover,
+html.dark-mode-active .hover\:bg-slate-100:hover {
+  background-color: var(--dw-bg-surface) !important;
+}
+
+html.dark-mode-active .bg-slate-200,
+html.dark-mode-active .hover\:bg-slate-200:hover {
+  background-color: var(--dw-bg-input) !important;
+}
+
+html.dark-mode-active .bg-slate-700,
+html.dark-mode-active .hover\:bg-slate-700:hover {
+  background-color: var(--dw-border) !important;
+}
+
+html.dark-mode-active .bg-slate-800,
+html.dark-mode-active .hover\:bg-slate-800:hover,
+html.dark-mode-active .file\:bg-slate-800::file-selector-button,
+html.dark-mode-active .hover\:file\:bg-slate-800:hover::file-selector-button,
+html.dark-mode-active .file\:hover\:bg-slate-800::file-selector-button:hover {
+  background-color: var(--dw-bg-surface) !important;
+}
+
+html.dark-mode-active .bg-slate-950,
+html.dark-mode-active .hover\:bg-slate-950:hover,
+html.dark-mode-active .bg-slate-900,
+html.dark-mode-active .hover\:bg-slate-900:hover,
+html.dark-mode-active .file\:bg-slate-950::file-selector-button,
+html.dark-mode-active .file\:bg-slate-900::file-selector-button,
+html.dark-mode-active .hover\:file\:bg-slate-950:hover::file-selector-button,
+html.dark-mode-active .hover\:file\:bg-slate-900:hover::file-selector-button,
+html.dark-mode-active .file\:hover\:bg-slate-950::file-selector-button:hover,
+html.dark-mode-active .file\:hover\:bg-slate-900::file-selector-button:hover {
+  background-color: var(--dw-bg-base) !important;
+}
+
+html.dark-mode-active .border-slate-100,
+html.dark-mode-active .border-slate-200,
+html.dark-mode-active .border-slate-300,
+html.dark-mode-active .border-slate-700,
+html.dark-mode-active .border-slate-800,
+html.dark-mode-active .border-slate-900,
+html.dark-mode-active .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.dark-mode-active .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+html.dark-mode-active .divide-slate-700 > :not([hidden]) ~ :not([hidden]),
+html.dark-mode-active .divide-slate-800 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--dw-border) !important;
+}
+/* Drawer, Drawer Header & Quiz Question Info - Elevated Floating Surface */
+html.dark-mode-active .list-group-item,
+html.dark-mode-active .message-app,
+html.dark-mode-active .message-app .btn,
+html.dark-mode-active .card-body,
+html.dark-mode-active .que .info {
+  background-color: var(--dw-bg-elevated) !important;
+  color: var(--dw-text-primary) !important;
+  border: 1px solid var(--dw-border) !important;
+}
+
+html.dark-mode-active a#message-user-button,
+html.dark-mode-active .preferences-container .preference-table {
+  color: #fff!important;
+}
+
+html.dark-mode-active .maincalendar .calendarmonth td.today .day-number-circle{
+  background-color: var(--dw-bg-elevated) !important;
+}
+html.dark-mode-active .calendarmonth td.clickable:hover {
+  background: var(--dw-border) !important;
+  color: var(--dw-text-primary) !important;
+}
+/* Quiz Question Formulation - Glassmorphism Surface */
+html.dark-mode-active .que .formulation {
+  background: var(--dw-formulation-bg) !important;
+  background-color: var(--dw-formulation-bg-fallback) !important;
+  backdrop-filter: blur(16px) saturate(100%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(100%) !important;
+  color: var(--dw-text-primary) !important;
+  border: 1px solid var(--dw-formulation-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Form Controls & Login Area */
+html.dark-mode-active .login-wrapper .login-area .login-form-area,
+html.dark-mode-active .form-control,
+html.dark-mode-active input[type="text"],
+html.dark-mode-active input[type="password"],
+html.dark-mode-active input[type="email"],
+html.dark-mode-active textarea,
+html.dark-mode-active select {
+  background-color: var(--dw-bg-input) !important;
+  color: var(--dw-text-primary) !important;
+  border-color: var(--dw-border) !important;
+  box-shadow: none !important;
+}
+
+/* Headings & Links */
+html.dark-mode-active h1 {
+  color: var(--dw-accent) !important;
+}
+
+html.dark-mode-active h2,
+html.dark-mode-active h3 {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active h4,
+html.dark-mode-active h5,
+html.dark-mode-active h6,
+html.dark-mode-active .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h1,
+html.dark-mode-active .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h2,
+html.dark-mode-active .login-wrapper.login_theme--login_theme_block .login-area .login-form-area .form-content h3 {
+  color: var(--dw-accent) !important;
+}
+
+html.dark-mode-active a,
+html.dark-mode-active .login-wrapper .login-area .login-form-area a {
+  color: var(--dw-link) !important;
+}
+
+html.dark-mode-active a:hover {
+  color: var(--dw-link-hover) !important;
+}
+
+html.dark-mode-active a.qnbutton{
+  color: var(--dw-bg-base) !important;
+}
+
+html.dark-mode-active .path-mod-quiz #mod_quiz_navblock .qnbutton .thispageholder {
+  border: none;
+}
+
+html.dark-mode-active .path-mod-quiz #mod_quiz_navblock .qnbutton.complete .trafficlight{
+  background-color: var(--dw-accent) !important;
+  opacity: 0.5;
+}
+html.dark-mode-active a.qnbutton:hover{
+  color: var(--dw-bg-elevated) !important;
+}
+
+
+/* Quick Links & Activity Cards */
+html.dark-mode-active .block-my-links .ff_one {
+  background: var(--dw-glass-bg) !important;
+  background-color: var(--dw-bg-base) !important;
+  backdrop-filter: blur(12px) saturate(100%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(100%) !important;
+  border: 1px solid var(--dw-border) !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active .block-my-links .ff_one .detais {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active .activity-item,
+html.dark-mode-active .activityinstance,
+html.dark-mode-active .course-content .section .activity-item {
+  background: var(--dw-glass-bg) !important;
+  background-color: var(--dw-bg-surface) !important;
+  backdrop-filter: blur(12px) saturate(100%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(100%) !important;
+  border: 1px solid var(--dw-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active .activity-item .activity-name-area .aalink {
+  color: #fff !important;
+}
+
+/* Alerts (Theme-harmonious semantic variants) */
+html.dark-mode-active .alert-success {
+  --dw-alert-accent: #8db69b;
+  --dw-alert-text: #d1fae5;
+  --dw-alert-border: rgba(141, 182, 155, 0.25);
+  --dw-alert-bg: rgba(141, 182, 155, 0.07);
+}
+
+html.dark-mode-active .alert-info {
+  --dw-alert-accent: #8eaccf;
+  --dw-alert-text: #e0f2fe;
+  --dw-alert-border: rgba(142, 172, 207, 0.25);
+  --dw-alert-bg: rgba(142, 172, 207, 0.07);
+}
+
+html.dark-mode-active .alert-warning {
+  --dw-alert-accent: #c2ab7e;
+  --dw-alert-text: #fef3c7;
+  --dw-alert-border: rgba(194, 171, 126, 0.25);
+  --dw-alert-bg: rgba(194, 171, 126, 0.07);
+}
+
+html.dark-mode-active .alert-danger {
+  --dw-alert-accent: #ca979d;
+  --dw-alert-text: #ffe4e6;
+  --dw-alert-border: rgba(202, 151, 157, 0.25);
+  --dw-alert-bg: rgba(202, 151, 157, 0.07);
+}
+
+html.dark-mode-active .alert-success,
+html.dark-mode-active .alert-info,
+html.dark-mode-active .alert-warning,
+html.dark-mode-active .alert-danger {
+  background: var(--dw-alert-bg), var(--dw-glass-bg) !important;
+  background-color: var(--dw-bg-surface) !important;
+  color: var(--dw-alert-text) !important;
+  backdrop-filter: blur(12px) saturate(100%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(100%) !important;
+  border: 1px solid var(--dw-alert-border) !important;
+  border-left: 4px solid var(--dw-alert-accent) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.12) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active .alert-success a,
+html.dark-mode-active .alert-info a,
+html.dark-mode-active .alert-warning a,
+html.dark-mode-active .alert-danger a,
+html.dark-mode-active .alert-success .close,
+html.dark-mode-active .alert-info .close,
+html.dark-mode-active .alert-warning .close,
+html.dark-mode-active .alert-danger .close,
+html.dark-mode-active .alert-success .btn-close,
+html.dark-mode-active .alert-info .btn-close,
+html.dark-mode-active .alert-warning .btn-close,
+html.dark-mode-active .alert-danger .btn-close {
+  color: var(--dw-alert-accent) !important;
+}
+
+html.dark-mode-active .alert-success .close:hover,
+html.dark-mode-active .modal .close,
+html.dark-mode-active .alert-info .close:hover,
+html.dark-mode-active .moodle-dialogue-base .closebutton,
+html.dark-mode-active .alert-warning .close:hover,
+html.dark-mode-active .alert-danger .close:hover {
+  color: #ffffff !important;
+}
+
+html.dark-mode-active .activity-item:hover,
+html.dark-mode-active .activityinstance:hover {
+  background: var(--dw-glass-hover-bg) !important;
+  border-color: var(--dw-link) !important;
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45), 0 0 15px var(--dw-glass-hover-glow) !important;
+  transform: translateY(-2px) !important;
+}
+
+html.dark-mode-active .activity-item .activity-dates,
+html.dark-mode-active .activity-item .text-muted {
+  color: var(--dw-text-muted) !important;
+}
+
+/* Dropdowns */
+html.dark-mode-active .dropdown-menu,
+html.dark-mode-active .dropdown .dropdown-menu,
+html.dark-mode-active .dropdown .dropdown-menu a {
+  color: var(--dw-text-primary) !important;
+  background-color: var(--dw-bg-input) !important;
+}
+
+html.dark-mode-active .dropdown-menu a:hover,
+html.dark-mode-active .dropdown .dropdown-menu a:hover {
+  background-color: var(--dw-border) !important;
+  color: var(--dw-link) !important;
+}
+
+/* Breadcrumbs */
+html.dark-mode-active #page-header .crumbs li a,
+html.dark-mode-active #page-header .crumbs li span {
+  background: var(--dw-bg-input) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active #page-header .crumbs li a:before,
+html.dark-mode-active #page-header .crumbs li span:before {
+  border-left: 15px solid var(--dw-bg-input) !important;
+}
+
+html.dark-mode-active #page-header .crumbs li a:after,
+html.dark-mode-active #page-header .crumbs li span:after {
+  border-left: 15px solid var(--dw-bg-elevated) !important;
+  right: -15px;
+  z-index: 1;
+}
+
+/* Activity Header & Notifications Popover */
+html.dark-mode-active .path-mod .activity-header:not(:empty) {
+  background-color: var(--dw-bg-input) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active .popover-region-container,
+html.dark-mode-active .popover-region-footer-container,
+html.dark-mode-active .popover-region-content-container {
+  background-color: var(--dw-bg-input) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active .content-item-container {
+  border-bottom: 1px solid var(--dw-border) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+html.dark-mode-active .content-item-container.unread {
+  background-color: var(--dw-bg-base) !important;
+}
+
+html.dark-mode-active .content-item-container:hover {
+  background-color: var(--dw-border) !important;
+}
+
+html.dark-mode-active .btn-cancel{
+  border-color: var(--dw-border) !important;
+  color: #fff !important;
+}
+
+html.dark-mode-active .btn-cancel:hover{
+  background-color: var(--dw-btn-primary-hover-bg) !important;
+  border-color: var(--dw-border) !important;
+  color: #fff !important;
+}
+
+/* Frontpage Sections (Site News & Course List) */
+html.dark-mode-active .degrade-theme-red1 #site-news-forum,
+html.dark-mode-active .moodle-dialogue-base .moodle-dialogue-wrap,
+html.dark-mode-active .degrade-theme-red1 .frontpage-course-list,
+html.dark-mode-active #page-site-index .frontpage-simplesearchform-search {
+  background: var(--dw-section-bg) !important;
+  background-color: var(--dw-bg-base) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+/* Course Cards */
+html.dark-mode-active .frontpage-course-box .course-item {
+  background: var(--dw-glass-bg) !important;
+  backdrop-filter: blur(17px) !important;
+  border: 1px solid var(--dw-border) !important;
+  color: var(--dw-text-primary) !important;
+}
+
+/* Tables */
+html.dark-mode-active .generaltable {
+  color: var(--dw-text-primary) !important;
+  border-color: var(--dw-border) !important;
+}
+
+html.dark-mode-active .generaltable th,
+html.dark-mode-active .generaltable tbody th {
+  color: var(--dw-accent) !important;
+  background-color: var(--dw-bg-input) !important;
+}
+
+html.dark-mode-active .generaltable td {
+  background-color: var(--dw-bg-base) !important;
+  color: var(--dw-text-primary) !important;
+  border-color: var(--dw-border) !important;
+}
+
+html.dark-mode-active .generaltable tbody>tr:nth-child(odd)>th,
+html.dark-mode-active .generaltable tbody>tr:nth-child(odd)>td {
+  background-color: var(--dw-bg-table-odd) !important;
+}
+
+html.dark-mode-active .table-bordered th,
+html.dark-mode-active .table-bordered td {
+  border: 1px solid var(--dw-border);
+}
+
+/* Skip Links */
+html.dark-mode-active .sr-only-focusable:not(:focus),
+html.dark-mode-active .fa-sr-only-focusable:not(:focus) {
+  color: var(--dw-accent) !important;
+  background-color: var(--dw-bg-input) !important;
+}
+
+/* Buttons */
+html.dark-mode-active .btn-primary,
+html.dark-mode-active input[type="submit"],
+html.dark-mode-active button[type="submit"] {
+  background-color: var(--dw-btn-primary-bg) !important;
+  background: var(--dw-btn-primary-bg) !important;
+  border-color: var(--dw-btn-primary-border) !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode-active .btn-primary:hover {
+  background-color: var(--dw-btn-primary-hover-bg) !important;
+  border-color: var(--dw-btn-primary-hover-border) !important;
+}
+
+html.dark-mode-active .btn-secondary {
+  background-color: var(--dw-bg-input) !important;
+  background: var(--dw-bg-input) !important;
+  border-color: var(--dw-border) !important;
+  color: var(--dw-accent) !important;
+}
+
+html.dark-mode-active .btn-secondary:hover, html.dark-mode-active .fp-viewbar:not(.disabled) a.checked {
+  background-color: var(--dw-border) !important;
+  color: var(--dw-btn-secondary-hover-color) !important;
+  border-color: var(--dw-accent) !important;
+  z-index: 1;
+}
+
+/* Outline Secondary Dropdown Buttons */
+html.dark-mode-active .btn-outline-secondary,
+html.dark-mode-active .btn.btn-outline-secondary {
+  color: var(--dw-accent) !important;
+  border-color: var(--dw-accent) !important;
+  background-color: transparent !important;
+}
+
+html.dark-mode-active .btn-outline-secondary:hover,
+html.dark-mode-active .btn.btn-outline-secondary:hover,
+html.dark-mode-active .btn.btn-outline-secondary.dropdown-toggle:hover,
+html.dark-mode-active .btn.btn-outline-secondary.dropdown-toggle:focus {
+  color: #ffffff !important;
+  background-color: var(--dw-btn-primary-bg) !important;
+  border-color: var(--dw-btn-primary-border) !important;
+}
+
+/* Pagination */
+html.dark-mode-active .page-item .page-link {
+  color: #ffffff !important;
+  background-color: var(--dw-bg-input) !important;
+  border-color: var(--dw-border) !important;
+}
+
+html.dark-mode-active .page-item.active .page-link,
+html.dark-mode-active .page-item .page-link:hover {
+  background-color: var(--dw-btn-primary-bg) !important;
+  border-color: #ffffff !important;
+}
+
+/* Activity Navigation & Messaging */
+html.dark-mode-active .activity-navigation #prev-activity-link,
+html.dark-mode-active .activity-navigation #next-activity-link {
+  background: var(--dw-glass-bg) !important;
+  background-color: var(--dw-bg-surface) !important;
+  border: 1px solid var(--dw-border) !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  color: #fff !important;
+  white-space: pre-wrap;
+}
+
+html.dark-mode-active .message-app .message.send,
+html.dark-mode-active .message-app .message.received {
+  background: var(--dw-glass-bg) !important;
+  background-color: var(--dw-bg-surface) !important;
+  color: #fff !important;
+  border: 1px solid var(--dw-border) !important;
+  border-radius: 12px !important;
+  margin: 10px 0;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.dark-mode-active .message-app .message.received h6 {
+  color: var(--dw-accent) !important;
+}
+
+/* Grade Report, Tertiary Navigation & Search */
+html.dark-mode-active .path-grade-report-user .user-report-container {
+  background-color: var(--dw-bg-base) !important;
+  color: #fff !important;
+}
+
+html.dark-mode-active .tertiary-navigation .tertiary-navigation-selector .dropdown-toggle {
+  color: #fff !important;
+}
+
+html.dark-mode-active .simplesearchform .input-group-append .btn {
+  background: none !important;
+}
+
+/* Secondary Navigation Container & Active Tabs */
+html.dark-mode-active .secondary-navigation {
+  background-color: var(--dw-bg-base) !important;
+  border-bottom: 1px solid var(--dw-border) !important;
+}
+
+html.dark-mode-active .secondary-navigation .navigation .nav-tabs .nav-item .nav-link.active,
+html.dark-mode-active .secondary-navigation .navigation .nav-tabs .nav-link.active {
+  color: var(--dw-accent) !important;
+  background-color: var(--dw-bg-input) !important;
+}
+
+/* Tailwind Slate Gradient Surfaces */
+html.dark-mode-active .bg-gradient-to-br.from-slate-800.to-slate-600 {
+  background: linear-gradient(
+    to bottom right,
+    var(--dw-bg-surface),
+    color-mix(in srgb, var(--dw-accent) 6%, var(--dw-bg-elevated))
+  ) !important;
+  background-color: var(--dw-bg-surface) !important;
+}

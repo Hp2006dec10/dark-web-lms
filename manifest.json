@@ -26,12 +26,8 @@
       "matches": ["<all_urls>"],
       "js": ["content/content.js"],
       "css": [
-        "content/content.css",
-        "content/theme-blue.css",
-        "content/theme-green.css",
-        "content/theme-purple.css",
-        "content/theme-red.css",
-        "content/theme-amber.css"
+        "content/theme-variables.css",
+        "content/content.css"
       ],
       "run_at": "document_start"
     }

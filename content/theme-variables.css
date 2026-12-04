@@ -1,0 +1,152 @@
+/* ==========================================================================
+   THEME VARIABLES (Theme-wise CSS Custom Properties)
+   Add a new theme by copying a block below with [data-theme="<name>"].
+   All rules in content.css automatically consume these variables.
+   Muted accents retain each theme's hue over softly tinted charcoal surfaces.
+   ========================================================================== */
+
+/* Blue Theme */
+html.dark-mode-active[data-theme="blue"] {
+  --dw-bg-base: #101419;
+  --dw-bg-surface: #181e25;
+  --dw-bg-table-odd: #151b22;
+  --dw-bg-elevated: #222a34;
+  --dw-bg-translucent: rgba(24, 30, 37, 0.92);
+  --dw-bg-input: #222a34;
+  --dw-border: #303b48;
+  --dw-text-primary: #e1e6ec;
+  --dw-text-muted: #a2adba;
+  --dw-accent: #8eaccf;
+  --dw-link: #8eaccf;
+  --dw-link-hover: #b0c6df;
+  --dw-btn-primary-bg: #405d7c;
+  --dw-btn-primary-hover-bg: #4b6b8e;
+  --dw-btn-primary-border: #405d7c;
+  --dw-btn-primary-hover-border: #4b6b8e;
+  --dw-btn-secondary-hover-color: #b0c6df;
+  --dw-header-bg: #181e25;
+  --dw-section-bg: #181e25;
+  --dw-glass-bg: #181e25;
+  --dw-glass-hover-bg: #222a34;
+  --dw-glass-hover-glow: transparent;
+  --dw-formulation-bg: #181e25;
+  --dw-formulation-bg-fallback: #181e25;
+  --dw-formulation-border: #303b48;
+}
+
+/* Green Theme (Default) */
+html.dark-mode-active,
+html.dark-mode-active[data-theme="green"] {
+  --dw-bg-base: #111613;
+  --dw-bg-surface: #191f1b;
+  --dw-bg-table-odd: #161c18;
+  --dw-bg-elevated: #232c26;
+  --dw-bg-translucent: rgba(25, 31, 27, 0.92);
+  --dw-bg-input: #232c26;
+  --dw-border: #344139;
+  --dw-text-primary: #e1e7e3;
+  --dw-text-muted: #a2afa6;
+  --dw-accent: #8db69b;
+  --dw-link: #8db69b;
+  --dw-link-hover: #adcdb7;
+  --dw-btn-primary-bg: #405e4b;
+  --dw-btn-primary-hover-bg: #4b6e57;
+  --dw-btn-primary-border: #405e4b;
+  --dw-btn-primary-hover-border: #4b6e57;
+  --dw-btn-secondary-hover-color: #adcdb7;
+  --dw-header-bg: #191f1b;
+  --dw-section-bg: #191f1b;
+  --dw-glass-bg: #191f1b;
+  --dw-glass-hover-bg: #232c26;
+  --dw-glass-hover-glow: transparent;
+  --dw-formulation-bg: #191f1b;
+  --dw-formulation-bg-fallback: #191f1b;
+  --dw-formulation-border: #344139;
+}
+
+/* Purple Theme */
+html.dark-mode-active[data-theme="purple"] {
+  --dw-bg-base: #151319;
+  --dw-bg-surface: #1e1b23;
+  --dw-bg-table-odd: #1a171f;
+  --dw-bg-elevated: #2a2531;
+  --dw-bg-translucent: rgba(30, 27, 35, 0.92);
+  --dw-bg-input: #2a2531;
+  --dw-border: #3d3546;
+  --dw-text-primary: #e7e2eb;
+  --dw-text-muted: #aca4b5;
+  --dw-accent: #b09bc5;
+  --dw-link: #b09bc5;
+  --dw-link-hover: #c9b9d9;
+  --dw-btn-primary-bg: #5e4c73;
+  --dw-btn-primary-hover-bg: #6e5986;
+  --dw-btn-primary-border: #5e4c73;
+  --dw-btn-primary-hover-border: #6e5986;
+  --dw-btn-secondary-hover-color: #c9b9d9;
+  --dw-header-bg: #1e1b23;
+  --dw-section-bg: #1e1b23;
+  --dw-glass-bg: #1e1b23;
+  --dw-glass-hover-bg: #2a2531;
+  --dw-glass-hover-glow: transparent;
+  --dw-formulation-bg: #1e1b23;
+  --dw-formulation-bg-fallback: #1e1b23;
+  --dw-formulation-border: #3d3546;
+}
+
+/* Red Theme */
+html.dark-mode-active[data-theme="red"] {
+  --dw-bg-base: #181314;
+  --dw-bg-surface: #231b1d;
+  --dw-bg-table-odd: #1e181a;
+  --dw-bg-elevated: #302527;
+  --dw-bg-translucent: rgba(35, 27, 29, 0.92);
+  --dw-bg-input: #302527;
+  --dw-border: #463639;
+  --dw-text-primary: #ebe2e3;
+  --dw-text-muted: #b6a5a8;
+  --dw-accent: #ca979d;
+  --dw-link: #ca979d;
+  --dw-link-hover: #ddb4b9;
+  --dw-btn-primary-bg: #794a51;
+  --dw-btn-primary-hover-bg: #8a565e;
+  --dw-btn-primary-border: #794a51;
+  --dw-btn-primary-hover-border: #8a565e;
+  --dw-btn-secondary-hover-color: #ddb4b9;
+  --dw-header-bg: #231b1d;
+  --dw-section-bg: #231b1d;
+  --dw-glass-bg: #231b1d;
+  --dw-glass-hover-bg: #302527;
+  --dw-glass-hover-glow: transparent;
+  --dw-formulation-bg: #231b1d;
+  --dw-formulation-bg-fallback: #231b1d;
+  --dw-formulation-border: #463639;
+}
+
+/* Amber Theme */
+html.dark-mode-active[data-theme="amber"] {
+  --dw-bg-base: #171510;
+  --dw-bg-surface: #211e18;
+  --dw-bg-table-odd: #1c1914;
+  --dw-bg-elevated: #2d2921;
+  --dw-bg-translucent: rgba(33, 30, 24, 0.92);
+  --dw-bg-input: #2d2921;
+  --dw-border: #423c30;
+  --dw-text-primary: #e9e5dd;
+  --dw-text-muted: #b1aa9b;
+  --dw-accent: #c2ab7e;
+  --dw-link: #c2ab7e;
+  --dw-link-hover: #d7c5a3;
+  --dw-btn-primary-bg: #6e5935;
+  --dw-btn-primary-hover-bg: #80683e;
+  --dw-btn-primary-border: #6e5935;
+  --dw-btn-primary-hover-border: #80683e;
+  --dw-btn-secondary-hover-color: #d7c5a3;
+  --dw-header-bg: #211e18;
+  --dw-section-bg: #211e18;
+  --dw-glass-bg: #211e18;
+  --dw-glass-hover-bg: #2d2921;
+  --dw-glass-hover-glow: transparent;
+  --dw-formulation-bg: #211e18;
+  --dw-formulation-bg-fallback: #211e18;
+  --dw-formulation-border: #423c30;
+}

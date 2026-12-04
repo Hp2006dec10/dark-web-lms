@@ -1,15 +1,15 @@
 :root {
-  --bg-primary: #0a0e17;
-  --bg-surface: #121824;
-  --bg-card: #1a2334;
+  --bg-primary: #14171c;
+  --bg-surface: #1c2128;
+  --bg-card: #262d36;
   --border-color: rgba(255, 255, 255, 0.08);
   
-  --text-main: #f1f5f9;
-  --text-muted: #94a3b8;
+  --text-main: #e1e6ec;
+  --text-muted: #a2adba;
   
-  --accent-cyan: #00e5ff;
-  --accent-blue: #3b82f6;
-  --accent-gradient: linear-gradient(135deg, #00e5ff, #3b82f6);
+  --accent-cyan: #8eaccf;
+  --accent-blue: #8eaccf;
+  --accent-gradient: var(--accent-blue);
   
   --radius-lg: 12px;
   --radius-md: 8px;
@@ -141,7 +141,7 @@ select {
 
 .host-remove-btn {
   cursor: pointer;
-  color: #ef4444;
+  color: #ca979d;
   font-weight: bold;
 }
 

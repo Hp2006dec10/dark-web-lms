@@ -60,14 +60,10 @@ dark-web-lms/
 ├── manifest.json         # Manifest V3 Extension Configuration
 ├── background/           # Background Service Worker & Context Menu handling
 │   └── service-worker.js
-├── content/              # Injected CSS Themes & Content Scripts
+├── content/              # Injected CSS Variables, Common Styles & Content Scripts
 │   ├── content.css
 │   ├── content.js
-│   ├── theme-amber.css
-│   ├── theme-blue.css
-│   ├── theme-green.css
-│   ├── theme-purple.css
-│   └── theme-red.css
+│   └── theme-variables.css
 ├── popup/                # Extension Toolbar Popup UI
 │   ├── popup.html
 │   ├── popup.css
