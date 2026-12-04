@@ -77,7 +77,7 @@ dark-web-lms/
 ```
 
 ---
-
+# (Or)
 ## Download and install
 
 1. Download `dark-web-lms.zip` from the
